@@ -171,5 +171,7 @@ License
 This project is provided for educational and demonstration purposes. You may adapt it for learning and non-commercial projects with appropriate attribution.
 
 ---
+![ESP32 Wi-Fi Stepper Motor Position Control - Rajan Robotics](ESP32_WiFi_Stepper_Motor_Position_Control.png)
+---
 
 Rajan Robotics – Vision to Reality
